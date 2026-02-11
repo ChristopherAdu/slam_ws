@@ -61,6 +61,29 @@ slam_ws/
 
 **Note:** Raw SLAM data (41GB) is not included in this repository due to GitHub size constraints. Analysis results and visualizations are provided in `slam_analysis/analysis/results_*/`.
 
+## 📦 Raw Data Download
+
+The complete raw SLAM data is available for download:
+
+**Google Drive:** [Download SLAM Data (12GB compressed)](https://drive.google.com/file/d/1Eg1j6t9TIa0hbAy-Ouhw-5O4dFL9KoiZ/view?usp=sharing)
+
+- **Compressed Size:** 12GB
+- **Uncompressed Size:** 41GB
+- **Format:** ZIP archive containing ROS2 MCAP bag files
+- **Contents:** All three experimental sessions (well-lit, low-light, populated)
+
+### To Use the Data:
+
+```bash
+# Download the ZIP file from Google Drive
+# Then extract to your slam_ws directory:
+unzip slam_data.zip -d ~/slam_ws/
+
+# Verify data structure
+ls ~/slam_ws/data/
+# Should show: session1_welllit/ session2_lowlight/ session3_populated/
+```
+
 ## 🚀 Quick Start
 
 ### Prerequisites
