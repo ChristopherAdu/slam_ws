@@ -74,65 +74,8 @@ seaborn>=0.12.0  # Optional
 
 ## Available Tools
 
-### 1. **analyze_slam_data.py**
-Basic analysis tool using metadata for quick insights.
-
-**Features:**
-- Topic frequency analysis
-- Message count statistics
-- Basic sensor data extraction
-- Simple plotting
-
-**Usage:**
-```bash
-# Basic analysis
-python analyze_slam_data.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/
-
-# With plots
-python analyze_slam_data.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ --plot
-
-# Extract specific topics
-python analyze_slam_data.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ \
-    --topics /scan /imu/data /odom --extract
-```
-
----
-
-### 2. **extract_trajectory.py**
-Specialized tool for trajectory analysis and comparison.
-
-**Features:**
-- Odometry trajectory extraction
-- SLAM localization trajectory extraction
-- Drift calculation
-- 2D and 3D trajectory visualization
-- Trajectory length and speed analysis
-
-**Usage:**
-```bash
-# Extract and analyze trajectories
-python extract_trajectory.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/
-
-# With visualization
-python extract_trajectory.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ --plot
-
-# Custom output directory
-python extract_trajectory.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ \
-    --plot --output ./my_results
-```
-
-**Output:**
-- Trajectory length (meters)
-- Average speed (m/s)
-- Drift analysis (odometry vs SLAM)
-- 2D trajectory plot
-- 3D trajectory plot
-- Height profile over time
-
----
-
-### 3. **slam_analyzer.py**
-Professional-grade comprehensive analysis tool.
+### 1. **slam_analyzer.py**
+Professional-grade comprehensive analysis tool for individual SLAM sessions.
 
 **Features:**
 - Complete sensor data extraction
@@ -165,6 +108,37 @@ python comprehensive_slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20
 - `plots/{session}_frequencies.png` - Sensor frequency timeline
 - `plots/{session}_trajectories.png` - Trajectory comparison
 - `plots/{session}_imu.png` - IMU data visualization
+
+---
+
+### 2. **analyze_all_sessions.py**
+Batch analysis tool for processing multiple SLAM sessions and generating comparative reports.
+
+**Features:**
+- Analyzes all three sessions automatically
+- Calls slam_analyzer.py for each session
+- Generates comparative metrics
+- Creates summary reports
+- Compares performance across conditions
+
+**Usage:**
+```bash
+# Analyze all sessions
+python analyze_all_sessions.py
+
+# Results will be saved in:
+# - results_session1_welllit/
+# - results_session2_lowlight/
+# - results_session3_populated/
+# - comparative_results.txt
+# - comparative_results.json
+```
+
+**Output:**
+- Individual session results (JSON + TXT + plots)
+- Comparative analysis report
+- Session summary table
+- Sensor frequency comparison
 
 ---
 
