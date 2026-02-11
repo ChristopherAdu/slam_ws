@@ -91,14 +91,14 @@ Professional-grade comprehensive analysis tool for individual SLAM sessions.
 **Usage:**
 ```bash
 # Full analysis (recommended)
-python comprehensive_slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/
+python slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554
 
 # Specify output directory
-python comprehensive_slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ \
+python slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554 \
     --output ./analysis_results
 
 # Quick analysis without plots
-python comprehensive_slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554/ \
+python slam_analyzer.py ~/slam_ws/data/session1_welllit/welllit_20251201_025554 \
     --no-plots
 ```
 
@@ -156,10 +156,10 @@ ros2 bag info session1_welllit/welllit_20251201_025554/
 
 ```bash
 # Navigate to analysis directory
-cd ~/slam_ws/data/analysis
+cd ~/slam_ws/slam_analysis/analysis
 
 # Run comprehensive analysis
-python comprehensive_slam_analyzer.py ../session1_welllit/welllit_20251201_025554/
+python slam_analyzer.py ../../data/session1_welllit/welllit_20251201_025554
 ```
 
 ### Step 3: Review Results
@@ -228,7 +228,7 @@ SESSIONS=(
 
 for session in "${SESSIONS[@]}"; do
     echo "Analyzing $session..."
-    python comprehensive_slam_analyzer.py ~/slam_ws/data/$session/
+    python slam_analyzer.py ~/slam_ws/data/$session
     echo "---"
 done
 
@@ -279,7 +279,7 @@ chmod +x *.py
 **3. Memory Issues (Large Bags)**
 ```bash
 # Use --no-plots for quick analysis
-python comprehensive_slam_analyzer.py <bag_path> --no-plots
+python slam_analyzer.py <bag_path> --no-plots
 ```
 
 **4. Visualization Issues**
@@ -311,55 +311,6 @@ analysis_results/
     ├── session_name_frequencies.png
     ├── session_name_trajectories.png
     └── session_name_imu.png
-```
-
----
-
-## Advanced Usage
-
-### Custom Analysis
-
-```python
-#!/usr/bin/env python3
-from comprehensive_slam_analyzer import ComprehensiveSLAMAnalyzer
-
-# Create analyzer
-analyzer = ComprehensiveSLAMAnalyzer(
-    bag_path='~/slam_ws/data/session1_welllit/welllit_20251201_025554/',
-    output_dir='./custom_results'
-)
-
-# Extract data
-analyzer.extract_all_data()
-
-# Run specific analyses
-freq_stats = analyzer.analyze_sensor_frequencies()
-odom_stats = analyzer.analyze_odometry_quality()
-imu_stats = analyzer.analyze_imu_data()
-slam_stats = analyzer.analyze_slam_performance()
-drift_stats = analyzer.calculate_drift()
-
-# Generate outputs
-analyzer.generate_comprehensive_plots()
-analyzer.save_results()
-analyzer.generate_report()
-```
-
-### Extract Specific Topics
-
-```python
-from rosbags.rosbag2 import Reader
-from rosbags.serde import deserialize_cdr
-
-bag_path = '~/slam_ws/data/session1_welllit/welllit_20251201_025554/'
-
-with Reader(bag_path) as reader:
-    connections = [x for x in reader.connections if x.topic == '/scan']
-    
-    for connection, timestamp, rawdata in reader.messages(connections=connections):
-        msg = deserialize_cdr(rawdata, connection.msgtype)
-        # Process LiDAR scan
-        print(f"Scan at {timestamp/1e9:.3f}s: {len(msg.ranges)} points")
 ```
 
 ---
