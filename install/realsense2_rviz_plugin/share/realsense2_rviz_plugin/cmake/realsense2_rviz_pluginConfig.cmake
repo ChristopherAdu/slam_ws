@@ -1,0 +1,1 @@
+/home/christopher/slam_ws/build/realsense2_rviz_plugin/ament_cmake_core/realsense2_rviz_pluginConfig.cmake

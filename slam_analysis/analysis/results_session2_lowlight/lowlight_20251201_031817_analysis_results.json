@@ -1,0 +1,216 @@
+{
+  "session_name": "lowlight_20251201_031817",
+  "analysis_timestamp": "2026-02-11T02:59:43.752608",
+  "metrics": {
+    "sensor_frequencies": {
+      "transforms": {
+        "message_count": 23946,
+        "duration": 1139.8290660381317,
+        "mean_frequency": 21.007535878365594,
+        "std_frequency": 1049966.4718399982,
+        "min_frequency": 0.8294767634794048,
+        "max_frequency": 4194304.0,
+        "mean_interval": 0.04760196558939786,
+        "std_interval": 0.10958711658321471,
+        "min_interval": 2.384185791015625e-07,
+        "max_interval": 1.2055792808532715,
+        "jitter": 230.21552834285163
+      },
+      "imu": {
+        "message_count": 45013,
+        "duration": 1139.6623136997223,
+        "mean_frequency": 39.49590984883592,
+        "std_frequency": 681.4998818310295,
+        "min_frequency": 2.804655899547904,
+        "max_frequency": 26886.5641025641,
+        "mean_interval": 0.02531907743934334,
+        "std_interval": 0.010100624007679642,
+        "min_interval": 3.719329833984375e-05,
+        "max_interval": 0.3565499782562256,
+        "jitter": 39.8933335224303
+      },
+      "magnetometer": {
+        "message_count": 45003,
+        "duration": 1139.4208261966705,
+        "mean_frequency": 39.495504176638946,
+        "std_frequency": 1084.0673137902622,
+        "min_frequency": 2.7958727536817323,
+        "max_frequency": 30615.357664233576,
+        "mean_interval": 0.025319337500481546,
+        "std_interval": 0.011100970395200815,
+        "min_interval": 3.266334533691406e-05,
+        "max_interval": 0.3576700687408447,
+        "jitter": 43.84384226083991
+      },
+      "lidar": {
+        "message_count": 13322,
+        "duration": 1139.3435039520264,
+        "mean_frequency": 11.691820731670138,
+        "std_frequency": 46.92199617992866,
+        "min_frequency": 2.5379985392741027,
+        "max_frequency": 4258.176649746193,
+        "mean_interval": 0.08552987793349046,
+        "std_interval": 0.017859839950765077,
+        "min_interval": 0.00023484230041503906,
+        "max_interval": 0.3940112590789795,
+        "jitter": 20.881404700066568
+      },
+      "battery": {
+        "message_count": 1139,
+        "duration": 1137.9963092803955,
+        "mean_frequency": 1.0000032431736152,
+        "std_frequency": 0.023298215514165114,
+        "min_frequency": 0.8969750990899592,
+        "max_frequency": 1.1917183566161857,
+        "mean_interval": 0.9999967568369029,
+        "std_interval": 0.023085114572874085,
+        "min_interval": 0.8391244411468506,
+        "max_interval": 1.1148581504821777,
+        "jitter": 2.3085189441908573
+      },
+      "encoder_left": {
+        "message_count": 1139,
+        "duration": 1138.0039496421814,
+        "mean_frequency": 0.9999965293247156,
+        "std_frequency": 0.027221418079105587,
+        "min_frequency": 0.851329197155703,
+        "max_frequency": 1.2414850921589353,
+        "mean_interval": 1.00000347068733,
+        "std_interval": 0.026789440208898684,
+        "min_interval": 0.8054869174957275,
+        "max_interval": 1.1746337413787842,
+        "jitter": 2.678934723145067
+      },
+      "encoder_right": {
+        "message_count": 1139,
+        "duration": 1138.0009660720825,
+        "mean_frequency": 0.9999991510797342,
+        "std_frequency": 0.03220898807280521,
+        "min_frequency": 0.8085346073609485,
+        "max_frequency": 1.3249742384793406,
+        "mean_interval": 1.0000008489209864,
+        "std_interval": 0.03142943055493627,
+        "min_interval": 0.7547316551208496,
+        "max_interval": 1.2368054389953613,
+        "jitter": 3.1429403873855732
+      },
+      "odometry": {
+        "message_count": 1139,
+        "duration": 1137.9887552261353,
+        "mean_frequency": 1.0000098812697515,
+        "std_frequency": 0.04761873389565148,
+        "min_frequency": 0.7627929510964035,
+        "max_frequency": 1.3610839335914469,
+        "mean_interval": 0.9999901188278869,
+        "std_interval": 0.046991431969045136,
+        "min_interval": 0.7347085475921631,
+        "max_interval": 1.310971736907959,
+        "jitter": 4.699189630406043
+      },
+      "point_cloud": {
+        "message_count": 316,
+        "duration": 1137.6241805553436,
+        "mean_frequency": 0.2768928486086058,
+        "std_frequency": 0.40442384952802557,
+        "min_frequency": 0.059679672866405,
+        "max_frequency": 6.117079473975128,
+        "mean_interval": 3.611505335096329,
+        "std_interval": 2.376314819828508,
+        "min_interval": 0.16347670555114746,
+        "max_interval": 16.756124019622803,
+        "jitter": 65.79845796531615
+      },
+      "occupancy_map": {
+        "message_count": 306,
+        "duration": 1137.3625333309174,
+        "mean_frequency": 0.26816427573604606,
+        "std_frequency": 0.7435930090628327,
+        "min_frequency": 0.04719925632687237,
+        "max_frequency": 7.819970989525653,
+        "mean_interval": 3.7290574863308765,
+        "std_interval": 2.5544602089167876,
+        "min_interval": 0.12787771224975586,
+        "max_interval": 21.186774492263794,
+        "jitter": 68.50149718207193
+      },
+      "slam_pose": {
+        "message_count": 357,
+        "duration": 1132.6471509933472,
+        "mean_frequency": 0.3143079463783431,
+        "std_frequency": 0.1978635134361223,
+        "min_frequency": 0.04990933853488821,
+        "max_frequency": 1.2398626258469858,
+        "mean_interval": 3.181593120767829,
+        "std_interval": 2.015383446210434,
+        "min_interval": 0.8065409660339355,
+        "max_interval": 20.036330461502075,
+        "jitter": 63.34510321433093
+      }
+    },
+    "odometry": {
+      "total_distance": 248.75200561583335,
+      "duration": 1137.9887552261353,
+      "average_speed": 0.21894665548115094,
+      "max_speed": 0.3973596221074897,
+      "position_range_x": [
+        -7.571773155520141,
+        33.413426707880404
+      ],
+      "position_range_y": [
+        -28.68367834106818,
+        6.992742955659842
+      ],
+      "position_range_z": [
+        0.0,
+        0.0
+      ],
+      "update_rate": 1.0008886245749096
+    },
+    "imu": {
+      "message_count": 45013,
+      "acceleration": {
+        "mean": [
+          0.49169415784329373,
+          0.0640557171261636,
+          -9.618713130095795
+        ],
+        "std": [
+          0.7814537539636016,
+          0.6252693516599624,
+          0.6888249764252692
+        ],
+        "magnitude_mean": 9.683267218999166,
+        "magnitude_std": 0.6898957197596199
+      },
+      "gyroscope": {
+        "mean": [
+          0.0004084285428653926,
+          0.00042262341990092166,
+          0.0011888033234844122
+        ],
+        "std": [
+          0.07766433665922676,
+          0.25340374350770584,
+          0.43602438023030754
+        ],
+        "magnitude_mean": 0.33778562805865564,
+        "magnitude_std": 0.3824461984677724
+      }
+    },
+    "slam": {
+      "map_updates": 306,
+      "point_cloud_updates": 316,
+      "localization_updates": 357,
+      "localization_rate": 0.3151908338681699
+    },
+    "drift": {
+      "drift_2d": 6.2205850629879675,
+      "drift_3d": 6.950049661201734,
+      "drift_x": 4.207606546923305,
+      "drift_y": 4.581672802826185,
+      "drift_z": -3.0995986461639404,
+      "total_distance": 248.75200561583335,
+      "drift_percentage": 2.500717551035504
+    }
+  }
+}

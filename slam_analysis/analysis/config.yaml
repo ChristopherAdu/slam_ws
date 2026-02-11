@@ -1,0 +1,72 @@
+# SLAM Analyzer Configuration
+# Customizable thresholds and parameters for analysis
+
+# Drift Thresholds (in centimeters)
+drift_thresholds:
+  level_1: 25.0  # Level 1: <25cm over 50m
+  level_2: 15.0  # Level 2: <15cm over 100m
+  level_3: 5.0   # Level 3: <5cm with ground truth
+
+# Sensor Frequency Targets (in Hz)
+sensor_frequencies:
+  lidar:
+    target: 10.0
+    min_acceptable: 8.0
+    max_acceptable: 12.0
+  
+  imu:
+    target: 40.0
+    min_acceptable: 20.0
+    max_acceptable: 50.0
+  
+  camera_rgb:
+    target: 30.0
+    min_acceptable: 5.0
+    max_acceptable: 35.0
+  
+  camera_depth:
+    target: 30.0
+    min_acceptable: 5.0
+    max_acceptable: 35.0
+  
+  odometry:
+    target: 10.0
+    min_acceptable: 5.0
+    max_acceptable: 15.0
+
+# Jitter Thresholds (percentage)
+jitter_thresholds:
+  excellent: 5.0   # <5% jitter
+  good: 10.0       # <10% jitter
+  acceptable: 20.0 # <20% jitter
+  poor: 20.0       # >20% jitter
+
+# SLAM Performance Thresholds
+slam_performance:
+  min_update_rate: 0.1  # Hz
+  min_loop_closure_rate: 0.8  # 80% success rate
+  max_processing_latency: 0.1  # 100ms
+
+# Analysis Parameters
+analysis:
+  frequency_window: 1.0  # seconds for rolling frequency calculation
+  trajectory_smoothing: 0  # 0 = no smoothing, >0 = window size
+  plot_dpi: 150  # DPI for saved plots
+  
+# Output Settings
+output:
+  save_json: true
+  save_txt_report: true
+  generate_plots: true
+  verbose: true
+
+# Plot Customization
+plots:
+  figure_size_large: [14, 10]
+  figure_size_medium: [14, 6]
+  line_width: 2.0
+  alpha: 0.7
+  grid_alpha: 0.3
+  font_size_title: 14
+  font_size_label: 11
+  font_size_legend: 10

@@ -1,0 +1,1 @@
+/home/christopher/slam_ws/build/ros2_gopigo3_msg/rosidl_generator_cpp/ros2_gopigo3_msg/msg/motor_status_lr.hpp

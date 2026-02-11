@@ -1,0 +1,59 @@
+================================================================================
+COMPARATIVE SLAM ANALYSIS REPORT
+================================================================================
+
+SESSION SUMMARY
+--------------------------------------------------------------------------------
+
+Session                 Duration (s)    Distance (m)      Drift (cm)
+--------------------------------------------------------------------------------
+session1_welllit               956.0          115.68         1118.64
+session2_lowlight             1138.0          248.75          622.06
+session3_populated             516.0          122.46         2481.49
+
+================================================================================
+
+SENSOR FREQUENCY COMPARISON
+--------------------------------------------------------------------------------
+
+
+session1_welllit:
+  transforms                19.38 Hz
+  lidar                     11.02 Hz
+  slam_pose                  0.11 Hz
+  point_cloud                0.08 Hz
+  occupancy_map              0.09 Hz
+  battery                    0.43 Hz
+  encoder_left               0.43 Hz
+  encoder_right              0.43 Hz
+  odometry                   0.42 Hz
+  magnetometer              37.86 Hz
+  imu                       37.86 Hz
+
+session2_lowlight:
+  transforms                21.01 Hz
+  imu                       39.50 Hz
+  magnetometer              39.50 Hz
+  lidar                     11.69 Hz
+  battery                    1.00 Hz
+  encoder_left               1.00 Hz
+  encoder_right              1.00 Hz
+  odometry                   1.00 Hz
+  point_cloud                0.28 Hz
+  occupancy_map              0.27 Hz
+  slam_pose                  0.31 Hz
+
+session3_populated:
+  battery                    0.73 Hz
+  encoder_left               0.73 Hz
+  encoder_right              0.73 Hz
+  odometry                   0.73 Hz
+  transforms                15.70 Hz
+  magnetometer              29.58 Hz
+  imu                       29.58 Hz
+  lidar                      8.35 Hz
+  slam_pose                  0.33 Hz
+  point_cloud                0.31 Hz
+  occupancy_map              0.31 Hz
+
+================================================================================

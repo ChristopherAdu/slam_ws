@@ -1,0 +1,1 @@
+/home/christopher/slam_ws/src/ros2_gopigo3_msg/msg/MotorStatus.msg

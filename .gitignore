@@ -1,0 +1,29 @@
+# Build artifacts (regenerable)
+build/
+log/
+logs/
+*.log
+
+# Data files (too large for GitHub - 41GB)
+data/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/index.lock
