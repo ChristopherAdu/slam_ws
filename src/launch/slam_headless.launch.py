@@ -17,7 +17,7 @@ def generate_launch_description():
         # Declare launch arguments
         DeclareLaunchArgument('use_sim_time', default_value='false'),
         
-        # 1. RPLiDAR A2 Node
+        # 1. RPLiDAR A1 Node
         Node(
             package='sllidar_ros2',
             executable='sllidar_node',
@@ -31,8 +31,8 @@ def generate_launch_description():
             }],
             output='screen'
         ),
-        
-        # 2. RealSense D435 Camera (matching resolutions)
+
+        # 2. RealSense D435i Camera (matching resolutions)
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource([
                 PathJoinSubstitution([

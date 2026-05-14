@@ -363,10 +363,12 @@ Average: 0.94 GB/min
 | **Session 2** | 248.8m | 6.22m | 6.95m | 2.50% | **Excellent** |
 | **Session 3** | 122.5m | 24.81m | 24.84m | 20.26% | Challenging |
 
-**Normalized Accuracy (per 100m):**
-- Session 1: 9.67 cm/100m
-- Session 2: 2.50 cm/100m ⭐ **Best Performance**
-- Session 3: 20.26 cm/100m
+**Drift as percentage of distance traveled:**
+- Session 1: 9.67 % (≈9.67 m of drift per 100 m traveled)
+- Session 2: 2.50 % (≈2.50 m of drift per 100 m traveled) ⭐ **Best Performance**
+- Session 3: 20.26 % (≈20.26 m of drift per 100 m traveled)
+
+> **Note (correction):** an earlier version of this section labeled these values as "cm/100m," which understated the drift by a factor of 100. The values are percentages — equivalently, meters of drift per 100 m traveled. The underlying measurements in § 7.1 (e.g., 11.19 m drift over 115.7 m for Session 1) are unchanged.
 
 ### 7.2 Drift Analysis
 
